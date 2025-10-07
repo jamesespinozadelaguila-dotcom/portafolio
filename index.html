@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="estilos.css">
+    
+</head>
+<body>
+    <!-- MENU ENCABEZADO -->
+    <div class="contenedor-header">
+        <header>
+            <div class="logo">
+                <a href="#">JAMES</a>
+            </div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#inicio" onclick="selecionar()">Inicio</a></li>
+                    <li><a href="#miInformacion" onclick="selecionar()">Mi Informacion</a></li>
+                    <li><a href="#skills" onclick="selecionar()">Experiencia</a></li>
+                    <li><a href="#curriculum" onclick="selecionar()">Curriculum</a></li>
+                    <li><a href="#portafolio" onclick="selecionar()">Portafolio</a></li>
+                    <li><a href="#contacto" onclick="selecionar()">Contacto</a></li>               
+                </ul>
+            </nav>
+            <div class="nav-responsive" onclick="mostrarOcultarMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </header>
+    </div>
+    <!-- SECCION INICIO -->
+
+    <section id="inicio" class="inicio">
+        <div class="contenido-banner">
+            <div class="contenedor-img">
+                <img src="img/james perfil.png" alt="">
+            </div>
+            <h1>JAMES Espinoza</h1>
+            <h2>Estudiante de Ingeniera de Software con Inteligencia Artificial-Senati</h2>
+            <div class="redes">
+                <a href="https://www.facebook.com/profile.php?id=100007457715142&mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://wa.me/51977569247"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/James-da"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION SOBRE MI -->
+    <section id="miInformacion" class="miInformacion">
+        <div class="contenido-seccion">
+            <h2>MI Descripcion</h2>
+            <p><span>Hola, soy JAMES Espinoza</span>Estudiante de Ingeneria de Software y matenimiento de Soporte TI.Cursando dos años con la nota media alta del curso hasta la fecha.Valores basados en el compromiso, el orden y la eficiencia para aportar con mis conocimientos en el campo requerido.
+                Como estudiante, estoy motivado para tener éxito en mi carrera y espero aplicar mis habilidades y conocimientos en el mundo laboral. Estoy buscando oportunidades para aplicar mis habilidades y desarrollarme como ingeniero de software mientras contribuyo al éxito de una organización</p>
+            
+            <div class="fila">
+                <!-- datos personales -->
+                <div class="col">
+                    <h3>Datos Personales</h3>
+                    <ul>
+                        <li>
+                            <strong>Cumpleaños</strong>
+                            02-09-2004
+                        </li>
+                        <li>
+                            <strong>Telefono</strong>
+                            +51 977 569 247
+                        </li>
+                        <li>
+                            <strong>Correo</strong>
+                            jamesespinozadelaguila@gmail.com
+                        </li>
+                        <li>
+                            <strong>Website GitHub</strong>
+                            github.com/james-da
+                        </li>
+                        <li>
+                            <strong>Direccion</strong>
+                            Psj. 12 de Octubre Mz "M" lt 10
+                        </li>
+                        <li>
+                            <strong>Cargo</strong>
+                            <span>Estudiante</span>
+                        </li>
+                    </ul>
+                 </div>
+                 <!-- intereses -->
+                  <div class="col">
+                    <h3>intereses</h3>
+                    <div class="contenedor-intereses">
+                        <div class="interes">
+                            <i class="fa-solid fa-futbol"></i>
+                            <span>Deportes</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-headphones"></i>
+                            <span>MUSICA</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-plane"></i>
+                            <span>VIAJAR</span>
+                        </div>
+                         <div class="interes">
+                            <i class="fa-solid fa-book"></i>
+                            <span>INGLES</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-gamepad"></i>
+                            <span>JUEGOS</span>
+                        </div>
+                        <div class="interes">
+                            <i class="fa-solid fa-motorcycle"></i>
+                            <span>MOTOS</span>
+                        </div>
+                    </div>
+                  </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECCION SKILLS -->
+    <section class="skills" id="skills">
+        <div class="contenido-seccion">
+            <h2>Estadisticas Profesional</h2>
+            <div class="fila">
+                <!-- Technical Skill -->
+                <div class="col">
+                    <h3>Technical Profesional</h3>
+                    <div class="skill">
+                        <span>Python</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>63%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>HTML & CSS</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>69%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Java</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>35%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>PHP</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>30%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>MySQL</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>80%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Professional Skills -->
+                <div class="col">
+                    <h3>Profesional estadisticas</h3>
+                    <div class="skill">
+                        <span>Comunicacion</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>90%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Trabajo en equipo</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>80%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Creatividad</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>72%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Esfuerzo y Dedicacion</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>95%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Gestión de Proyectos</span>
+                        <div class="barra-skill">
+                            <div class="progreso">
+                                <span>89%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECCION CURRICULUM -->
+    <section id="curriculum" class="curriculum">
+        <div class="contenido-seccion">
+            <h2>Curriculum</h2>
+            <div class="fila">
+                <div class="col izquierda">
+                    <h3>Educacion</h3>
+                    <div class="item izq">
+                        <h4>Primaria y Secundaria</h4>
+                        <span class="casa">Colegio Club de leones-MORB</span>
+                        <span class="fecha">2010 - 2016 / 2015 - 2021</span>
+                        <p>Hoy celebro con orgullo el cierre de dos etapas muy importantes: mi primaria y mi secundaria.
+                            A lo largo de estos años aprendí, crecí, me equivoqué y también logré cosas que jamás imaginé.
+                            Agradezco a mis maestros, compañeros y familia por su apoyo incondicional en este camino.
+                            Cada experiencia vivida me ha preparado para seguir adelante con más fuerza y determinación.
+                            Este no es el final, es solo el comienzo de nuevos sueños y retos por alcanzar.</p>
+                        <div class="conectori">
+                            <div class="circuloi"></div>
+                        </div>
+                    </div>
+                    <div class="item izq">
+                        <h4>Ingeneria de Software con IA</h4>
+                        <span class="casa">SENATI</span>
+                        <span class="fecha">2021 - 2024</span>
+                        <p>Aprendí a utilizar herramientas y tecnologías para crear soluciones informáticas que satisfagan las necesidades de los usuarios finales.Nos enseñaron a trabajar en diferentes plataformas y sistemas operativos, desde aplicaciones móviles hasta software de escritorio y web, y a garantizar la escalabilidad, la seguridad y la eficiencia de los sistemas implementados.</p>
+                        <div class="conectori">
+                            <div class="circuloi"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col derecha">
+                    <h3>Experiencia de Trabajo</h3>
+                    <div class="item der">
+                        <h4>FROM DEVELOPER</h4>
+                        <span class="casa">Nombre de compañia</span>
+                        <span class="fecha">2010 - 2020</span>
+                        <p></p>
+                        <div class="conectord">
+                            <div class="circulod"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECCION PORTFOLIO -->
+    <section id="portafolio" class="portafolio">
+        <div class="contenido-seccion">
+            <h2>Portafolio</h2>
+            <div class="galeria">
+                <div class="proyecto">
+                    <img src="img/img1.jpg" alt="">
+                    <div class="overlay">
+                    <h3>Expectativa</h3>
+                    <p>Fotografia</p>
+                    </div>
+                </div>
+                 <div class="proyecto">
+                    <img src="img/img2.jpeg" alt="">
+                    <div class="overlay">
+                    <h3>Expectativa</h3>
+                    <p>Fotografia</p>
+                    </div>
+                </div>
+                 <div class="proyecto">
+                    <img src="img/im3.png" alt="">
+                    <div class="overlay">
+                    <h3>Expectativa</h3>
+                    <p>Fotografia</p>
+                    </div>
+                </div>
+                 <div class="proyecto">
+                    <img src="img/img4.webp" alt="">
+                    <div class="overlay">
+                    <h3>Expectativa</h3>
+                    <p>Fotografia</p>
+                    </div>
+                </div>
+                 
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION CONTACTO -->
+    <section id="contacto" class="contacto">
+        <div class="contenido-seccion">
+            <h2>CONTACTO</h2>
+            <div class="fila">
+               <!-- Formulario -->
+                <div class="col">
+                    <input type="text" placeholder="Tu Nombre">
+                    <input type="text" placeholder="Telefonico">
+                    <input type="text" placeholder="Correo">
+                    <input type="text" placeholder="Tema">
+                    <textarea name="" id="" cols="30" rows="10" placeholder="mensaje"></textarea>
+                    <button>
+                        Enviar mensaje <i class="fa-solid fa-paper-plane"></i>
+                        <span class="overlay"></span>
+                    </button>
+                </div>
+                <!-- Mapa -->
+                 <div class="col">
+                    <img src="img/imgUbicacion.jpg" alt="">
+                    <div class="info">
+                        <ul>
+                            <li>
+                                <i class="fa-solid fa-location-dot"></i>
+                                Psj.12 De Octubre Mz "M" Lt 10
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-mobile-screen">
+                                    Llmanos: +51 939 311 577
+                                </i>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope"></i>
+                                Email: jamesespinozadelaguilagmail.com
+                            </li>
+                        </ul>
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <a href="#inicio" class="arriba">
+            <i class="fa-solid fa-angles-up"></i>
+        </a>
+        <div class="redes">
+            <a href="https://www.facebook.com/profile.php?id=100007457715142&mibextid=ZbWKwL"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://wa.me/51977569247"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/James-da"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+
+    
+
+
+
+
+
+
+
+
+
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
